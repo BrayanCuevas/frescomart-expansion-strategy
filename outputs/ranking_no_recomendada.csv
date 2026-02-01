@@ -1,0 +1,3 @@
+rank,id_tienda,nombre_tienda,estado,region,predicted_sales,pred_lower,pred_upper,prob_success,confidence_level,category,is_extrapolating,extrapolation_details,ranking_score
+49,C0043,Candidata CDM-043,CDMX,Centro,34.92856494907797,30.919665130489676,37.96604085734908,0.0,Baja,NO RECOMENDADA,True,ingreso_promedio (p4),0.2671779473839202
+50,C0044,Candidata CHI-044,Chihuahua,Norte,31.59685095446738,24.140369250111117,38.122206873887215,0.0,Baja,NO RECOMENDADA,True,dist_cedis_km (p97),0.18245654045052753

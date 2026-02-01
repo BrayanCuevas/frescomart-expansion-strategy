@@ -1,0 +1,5 @@
+rank,id_tienda,nombre_tienda,estado,region,predicted_sales,pred_lower,pred_upper,prob_success,confidence_level,category,is_extrapolating,extrapolation_details,ranking_score
+45,C0039,Candidata CDM-039,CDMX,Centro,48.1672231850428,43.403492287432016,52.2008534095303,0.26,Baja,CATEGORÍA C,True,densidad_poblacional (p8),0.3541077078852775
+46,C0002,Candidata VER-002,Veracruz,Sur,47.01707417954151,42.87493498286208,51.465777322647114,0.21,Alta,CATEGORÍA C,False,Ninguna,0.3416330431921681
+47,C0020,Candidata CDM-020,CDMX,Centro,43.14088146415311,39.538576563550684,45.906692393795076,0.0,Baja,CATEGORÍA C,True,poblacion_5km (p8); densidad_poblacional (p2),0.3070093094414762
+48,C0036,Candidata MIC-036,Michoacán,Occidente,44.32322235993576,39.50869198438396,48.720483026859924,0.02,Baja,CATEGORÍA C,True,densidad_poblacional (p5),0.28646550883502997
